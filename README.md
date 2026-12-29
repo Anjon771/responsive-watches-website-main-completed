@@ -1,13 +1,20 @@
-# Responsive Watches Website ⌚
-## [Watch it on youtube](https://youtu.be/QPxYdbbCjhQ)
-### Responsive Watches Website ⌚
+# Hours
 
-- Responsive Watches Website Using HTML CSS & JavaScript
-- Smooth scrolling in each section.
-- Includes a dark and light mode.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+A watch shop with a basket and a dial that runs through a whole day as you scroll. It works on phones and computers.
 
-Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/c/Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Started from [responsive-watches-website](https://github.com/bedimcode/responsive-watches-website) by Bedimcode. The page, styles and scripts were rewritten; the images come from the original.
